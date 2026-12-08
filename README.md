@@ -9,7 +9,9 @@
 
 **Демо:** видео ниже; доступ к живой версии — по запросу: [ponomaryovgleb@yandex.ru](mailto:ponomaryovgleb@yandex.ru)
 
-<!-- ВИДЕО: перетащить media/planka-demo.mp4 в редакторе README на сайте GitHub -->
+
+https://github.com/user-attachments/assets/76141fcb-bfc1-4bd6-841e-78c0d8f84de1
+
 
 ## Кратко
 
